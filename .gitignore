@@ -1,0 +1,16 @@
+# Originalunterlagen und Exporte bleiben lokal.
+*.pdf
+*.zip
+*.glb
+*.onnx
+*.onnx.json
+/03_Plaene/
+/04_Charaktere/
+/05_Fotos_Original/
+/Entwicklung/
+/02_Karte_1OG_Stationen.png
+node_modules/
+.env
+.env.*
+Thumbs.db
+.DS_Store

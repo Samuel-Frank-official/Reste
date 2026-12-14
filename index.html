@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RESTE · Nachtschicht</title><link rel="stylesheet" href="stil.css"></head>
+<body>
+<canvas id="bild"></canvas><div id="lens"></div><div id="atem"></div><div id="korn"></div>
+<main id="menu">
+<header><div class="tag"><i></i> Nachtschicht &nbsp; / &nbsp; 1. OG</div><button id="ton" title="Ton umschalten"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path id="wellen" d="M15 8q4 4 0 8M18 5q7 7 0 14"/></svg><span>Ton an</span></button></header>
+<div id="titel"><canvas id="logo" width="1160" height="322" aria-label="Reste"></canvas><div class="wahl">Wähle deine Figur</div></div>
+<div id="namen"></div>
+<div id="startbereich"><div id="spruch"></div>
+<div class="reihe"><button id="links" aria-label="Vorherige Figur">‹</button><button id="start" class="primär" disabled>Lade Büro …</button><button id="rechts" aria-label="Nächste Figur">›</button></div>
+<button id="weiter" hidden>Spiel fortsetzen</button></div>
+<footer><span>← &nbsp; → &nbsp; Figur wählen</span><span id="tipp">Kopfhörer empfohlen</span><span>↵ &nbsp; Schicht beginnen</span></footer>
+</main>
+<section id="hud" hidden>
+<div id="ziel"><small id="akt"></small><div id="auftrag"></div></div><div id="inventar"></div>
+<div id="punkt"></div><div id="hinweis"></div><div id="untertitel"></div><div id="tasten"></div><div id="meldung"></div>
+</section>
+<div id="blitz"></div>
+<section id="overlay" hidden><div id="karte">
+<div class="tag"><i></i> RESTE &nbsp; / &nbsp; Nachtschicht</div>
+<h1 id="überschrift"></h1><div id="text"></div><div id="zahlen" hidden><output id="code"></output><div id="pad"></div></div>
+<button class="primär" id="ok"></button><button id="zurück">Zur Auswahl</button>
+</div></section>
+<script src="three.js"></script><script src="figuren.js"></script><script src="stimmen.js"></script><script src="sprueche.js"></script>
+<script src="grundriss.js"></script><script src="ton.js"></script><script src="welt.js"></script><script src="ausstattung.js"></script><script src="monster.js"></script><script src="nacht.js"></script><script src="spannung.js"></script><script src="spiel.js"></script>
+</body></html>

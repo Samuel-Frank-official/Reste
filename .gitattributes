@@ -1,0 +1,6 @@
+* text=auto eol=lf
+# Eingebettete Assets und gebündelte Bibliothek nicht als Textdiff anzeigen.
+figuren.js -diff
+stimmen.js -diff
+sprueche.js -diff
+three.js -diff

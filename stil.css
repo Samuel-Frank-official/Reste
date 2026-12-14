@@ -1,0 +1,54 @@
+*{box-sizing:border-box} :root{color-scheme:dark;--rot:#f04432;--weiß:#eeeae0}
+body{margin:0;background:#030709;color:var(--weiß);font:16px Arial,sans-serif;overflow:hidden;user-select:none}
+[hidden]{display:none!important}
+#bild,#lens,#korn,main,section,#blitz{position:fixed;inset:0;width:100%;height:100%}
+#lens,#korn,#blitz,#hud{pointer-events:none}
+#atem{pointer-events:none;position:fixed;inset:0;opacity:0;background:radial-gradient(ellipse at center,transparent 28%,#09000144 58%,#5a100ec2 90%,#120300 104%);mix-blend-mode:multiply}
+body:not(.spiel) #atem{display:none}
+#lens{background:radial-gradient(ellipse at 50% 49%,transparent 36%,#0004 69%,#000c 105%),linear-gradient(#030708ab,transparent 35%,transparent 60%,#030607fa 93%)}
+body.spiel #lens{background:radial-gradient(ellipse at center,transparent 25%,#0003 68%,#000a 106%)}
+#korn{opacity:.105;mix-blend-mode:screen;animation:rauschen .34s infinite steps(3)}
+@keyframes rauschen{to{background-position:131px -73px}}
+button{font:inherit;color:inherit;background:none;border:none;cursor:pointer;transition:background .16s,color .16s,opacity .16s}
+button:hover{color:white;background:#ffffff16}button:focus-visible{outline:2px solid #fff}
+header,footer{display:flex;align-items:center;justify-content:space-between;position:absolute;left:3.6vw;right:3.6vw}
+header{top:4.3vh}footer{bottom:3.4vh;color:#c1cdca;font-size:12px;letter-spacing:1px}
+.tag,#ton,.wahl,#namen button,.primär,small,#weiter,#zurück,#inventar{font:bold 12px 'Courier New',monospace;text-transform:uppercase;letter-spacing:2px}
+.tag,#ton{display:flex;align-items:center;gap:12px}.tag i{background:var(--rot);box-shadow:0 0 12px #ec392470;width:8px;height:8px;display:inline-block}
+#ton{padding:9px 12px;letter-spacing:1px;border:1px solid #dae8e042;background:#0003}
+#titel{position:absolute;top:3.5vh;width:100%;text-align:center;pointer-events:none}
+#logo{display:block;width:min(55vh,55vw);height:16.5vh;margin:0 auto}
+.wahl{display:flex;align-items:center;justify-content:center;gap:15px;letter-spacing:.34em;color:#d0d6ce;margin-top:.7vh}
+.wahl:before,.wahl:after{content:"";height:1px;width:42px;background:#b9c9c475}
+#namen{position:absolute;top:67%;width:100%;height:6vh}
+#namen button{position:absolute;transform:translateX(-50%);padding:10px 0;width:min(17vw,23vh);font-size:clamp(11px,1.9vh,21px);text-shadow:0 2px 6px black;color:#bbbfba}
+#namen .aktiv{color:#fff}
+#namen .aktiv:before{content:"";position:absolute;top:0;left:35%;width:30%;height:3px;background:var(--rot);box-shadow:0 0 12px #ff311b}
+#startbereich{position:absolute;top:74%;text-align:center;width:100%}
+#spruch{color:#d1d6d2;font-size:clamp(13px,1.97vh,20px);font-style:italic;min-height:4.9vh;text-shadow:0 1px 5px #000}
+.reihe{display:flex;gap:10px;justify-content:center;align-items:stretch}
+.primär{height:clamp(42px,6.6vh,66px);padding:0 32px;background:#ca3526;font:700 clamp(12px,1.8vh,19px) Arial;letter-spacing:.13em;color:#fff4ea;box-shadow:inset 0 1px #ff8c7770,0 6px 28px #740e0a40}
+.primär:hover{background:#e94933}.primär:disabled{opacity:.55}
+#links,#rechts{border:1px solid #b3c2c247;width:clamp(42px,6.6vh,66px);font:30px Arial}
+#weiter,#zurück{display:block;margin:1.6vh auto 0;padding:7px;letter-spacing:1px}
+#ziel,#inventar{position:absolute;top:4%;padding:5px 14px;text-shadow:0 1px 5px black,0 0 8px #000}
+#ziel{left:3%;border-left:3px solid var(--rot);background:linear-gradient(90deg,#0009,transparent);max-width:70%}
+#inventar{right:2%;text-align:right;line-height:1.8}
+small{color:#ff806d}#auftrag{font-size:clamp(15px,2.4vh,24px);margin-top:5px}
+#punkt,#hinweis,#untertitel,#tasten,#meldung{position:absolute;left:50%;transform:translate(-50%,-50%);text-align:center;text-shadow:0 2px 5px black}
+#punkt{top:50%;width:5px;height:5px;border-radius:50%;background:#fffd;box-shadow:0 0 4px #000}
+#hinweis{top:69%;font-weight:bold;background:#070809cd;padding:10px 16px}
+#hinweis:empty,#untertitel:empty,#meldung:empty{display:none}
+#untertitel{top:83%;background:#060809db;padding:10px 20px;line-height:1.45;font-size:clamp(16px,2.6vh,28px);width:max-content;max-width:85%}
+#tasten{bottom:1%;width:96%;font:13px monospace;color:#e0e8e5}
+#meldung{top:32%;font:bold clamp(18px,4vh,38px) Arial;color:#ffebe5;text-shadow:0 0 12px #d21a08,0 3px 4px #000}
+#overlay{background:#010405d9;display:grid;place-items:center;backdrop-filter:blur(6px);overflow:auto}
+#karte{max-width:min(94vw,540px);padding:32px;text-align:center}
+#karte .tag{justify-content:center}h1{font-size:clamp(32px,6vh,60px);margin:24px 0 14px}
+#text{white-space:pre-line;line-height:1.65;color:#cad2ce;margin-bottom:24px}
+#pad{display:grid;grid-template-columns:repeat(3,68px);gap:6px;justify-content:center;margin:15px auto}
+#pad button{background:#243234;padding:10px;font:22px monospace}#pad button:hover{background:#435a5d}
+#code{font:32px monospace;letter-spacing:10px;color:#ff7967}
+@media(max-width:850px){footer{font-size:10px}#tipp{display:none}.tag,#ton,.wahl,#namen button{letter-spacing:1px;font-size:11px}#logo{height:14vh}#titel{top:7vh}}
+@media(max-height:560px){footer{display:none}#karte{padding:8px}#pad button{padding:5px}h1{margin:8px 0}#text{margin-bottom:8px}#spruch{min-height:6vh}}
+

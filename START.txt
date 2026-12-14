@@ -1,0 +1,30 @@
+RESTE  /  Nachtschicht  /  Vollständiges Spiel
+Den ganzen Ordner entpacken und index.html in Chrome oder Edge öffnen.
+Keine Installation und kein Internet erforderlich. Kopfhörer empfohlen.
+Das Spiel enthält flackerndes Licht und plötzliche Geräusche.
+
+Pfeile oder Mausklick zur Auswahl, Eingabetaste zum Start.
+WASD zum Gehen, Maus zum Umsehen. E zum Benutzen.
+Umschalttaste zum Rennen, C oder Strg zum Ducken. F schaltet nach dem Angriff
+die Taschenlampe ein. Esc pausiert, M schaltet den Ton um.
+Falls der Mauszeiger frei bleibt, ins Bild klicken. Alternativ mit den
+Pfeiltasten umsehen oder mit gedrückter linker Maustaste ziehen.
+
+Q zeigt kurz die Richtung zum nächsten Ziel. Der Pfeil weist zum nächsten
+Wegpunkt, die Entfernungsangabe ist die Luftlinie bis zum Ziel.
+Codes mit den Zifferntasten oder per Mausklick eingeben, mit Enter bestätigen.
+Im Versteck E zum Verlassen. Bleib beim Vorbeischleichen geduckt.
+
+Der Browser speichert am Blackout und nach jeder Festplatte lokal.
+Bei „Spiel fortsetzen“ im selben Browser und Ordner weitermachen.
+Eine neue Schicht ersetzt den letzten Spielstand. Im privaten Modus oder
+bei gesperrtem Browserspeicher gilt der Spielstand nur im geöffneten Tab.
+
+Für Änderungen an Wänden und Türen die Datei grundriss.js öffnen.
+Die Figuren und Stimmen sind in figuren.js, stimmen.js und sprueche.js
+eingebettet. Die neuen Szenen und Geräusche stehen in spannung.js und ton.js.
+Welt, Einrichtung, Spielablauf und Ton liegen als lesbarer Quelltext bei.
+
+Die Stimmen wurden lokal mit Piper (de_DE-thorsten-medium) erzeugt.
+Three.js samt GLTFLoader ist lokal gebündelt, siehe Three-Lizenz.txt.
+Die Karte und Figuren bitte privat halten.
