@@ -42,4 +42,6 @@ Three.js und der GLTFLoader sind lokal in `three.js` enthalten. Die zugehörige 
 
 ## Vertraulichkeit
 
-Das Spiel enthält einen vereinfachten realen Gebäudegrundriss und Figuren mit Fototexturen. Bitte das Repository privat halten und keine öffentliche Spielseite aktivieren.
+Der Ordner [Originale](Originale/) enthält das Design-Dokument, die Stationskarte, beide Gebäudepläne und die sechs Originalfotos. Zum Spielen wird dieser Ordner nicht benötigt.
+
+Das Spiel selbst enthält einen vereinfachten realen Gebäudegrundriss und Figuren mit Fototexturen. Bitte das Repository privat halten und keine öffentliche Spielseite aktivieren.

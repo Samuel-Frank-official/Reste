@@ -1,5 +1,7 @@
-# Originalunterlagen und Exporte bleiben lokal.
+# Freigegebene PDF-Vorlagen liegen unter Originale/.
 *.pdf
+!/Originale/01_Design-Dokument_Reste.pdf
+!/Originale/03_Plaene/*.pdf
 *.zip
 *.glb
 *.onnx
